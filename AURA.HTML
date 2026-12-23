@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AURA JEWELS | Luxury Jewellery</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="AURA.CSS">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar text-center">
+    ✨ Elegant Jewellery For Every Moment ✨
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">
+            AURA <span>JEWELS</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+                <li class="nav-item"><a class="nav-link" href="#products">Shop</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            </ul>
+
+            <div class="nav-action">
+
+                <input type="search" id="search"
+                    class="form-control search-box"
+                    placeholder="Search jewellery...">
+
+                <button class="nav-icon" id="wishlistButton" type="button">
+                    ♡ <span id="wishCount">0</span>
+                </button>
+
+                <button class="nav-icon" type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#cartDrawer">
+                    🛍️ <span id="cartCount">0</span>
+                </button>
+
+                <button class="btn gold-btn btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#loginModal">
+                    Login
+                </button>
+
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+
+            <p class="eyebrow">TIMELESS BEAUTY ● ETERNAL STYLE</p>
+
+            <h1>
+                Jewellery That <br>
+                <span>Tells Your Story</span>
+            </h1>
+
+            <p>
+                Discover elegant designs crafted to make
+                every moment unforgettable.
+            </p>
+
+            <a href="#products" class="btn gold-btn">
+                EXPLORE COLLECTION
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section-space" id="categories">
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <p class="eyebrow">EXPLORE OUR COLLECTION</p>
+            <h2>Shop By Category</h2>
+        </div>
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-6 col-md-3">
+                <button class="category-tile" data-category="Necklace">
+                    <img src="necklace.png" alt="Necklace">
+                    <span>Necklace</span>
+                </button>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <button class="category-tile" data-category="Earrings">
+                    <img src="earing.png" alt="Earrings">
+                    <span>Earrings</span>
+                </button>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <button class="category-tile" data-category="Rings">
+                    <img src="ring.png" alt="Rings">
+                    <span>Rings</span>
+                </button>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <button class="category-tile" data-category="Bangles">
+                    <img src="bangle.png" alt="Bangles">
+                    <span>Bangles</span>
+                </button>
+            </div>
+            <div class="col-6 col-md-3">
+                <button class="category-tile" data-category="Necklace">
+                    <img src="image.png" alt="Bracelet">
+                    <span>Bracelet</span>
+                </button>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <button class="category-tile" data-category="Earrings">
+                    <img src="image copy.png" alt="Earrings">
+                    <span>Earrings</span>
+                </button>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <button class="category-tile" data-category="Nose Ring">
+                    <img src="image copy 6.png" alt="Nose Ring">
+                    <span>Nose Ring</span>
+                </button>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <button class="category-tile" data-category="Bangles">
+                    <img src="image copy 2.png" alt="Bangles">
+                    <span>Bangles</span>
+                </button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section-space products-section" id="products">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <p class="eyebrow">HANDPICKED FOR YOU</p>
+            <h2>Our Beautiful Collection</h2>
+            <p class="muted">Find the perfect jewellery for your special moments.</p>
+        </div>
+
+        <div class="filter-row text-center my-4">
+
+            <button class="filter-btn active" data-filter="All">All</button>
+            <button class="filter-btn" data-filter="Necklace">Necklace</button>
+            <button class="filter-btn" data-filter="Earrings">Earrings</button>
+            <button class="filter-btn" data-filter="Rings">Rings</button>
+            <button class="filter-btn" data-filter="Bangles">Bangles</button>
+           
+
+        </div>
+
+        <div class="row g-4" id="productList"></div>
+
+        <p id="noProducts" class="text-center mt-4" hidden>
+            No products found. Try another search.
+        </p>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section section-space" id="about">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-md-6">
+                <img class="about-image"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4XhqoVrgArQwHQltR8KSKaxE8fT-rUx2TAmFQ6hw8XA&s=10"
+                    alt="Elegant Jewellery">
+            </div>
+
+            <div class="col-md-6">
+
+                <p class="eyebrow">THE AURA PROMISE</p>
+
+                <h2>Beauty in Every Detail</h2>
+
+                <p>
+                    At AURA JEWELS, we believe jewellery is more
+                    than an accessory. It is a reflection of your
+                    personality, memories and style.
+                </p>
+
+                <p>
+                    Explore beautiful designs for celebrations,
+                    everyday elegance and unforgettable gifts.
+                </p>
+
+                <a href="#products" class="btn gold-btn">Shop Now</a>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container text-center">
+
+        <h2>AURA <span>JEWELS</span></h2>
+
+        <p>Elegance that stays forever.</p>
+
+        <p class="footer-small">
+            © 2026 AURA JEWELS. Demo shopping website.
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- CART -->
+<div class="offcanvas offcanvas-end cart-panel"
+    tabindex="-1" id="cartDrawer">
+
+    <div class="offcanvas-header">
+        <h5>Your Shopping Bag</h5>
+
+        <button type="button" class="btn-close"
+            data-bs-dismiss="offcanvas"></button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <div id="cartItem"></div>
+
+        <div class="cart-total">
+
+            <h5>
+                Total:
+                <span id="totalPrice">₹0</span>
+            </h5>
+
+            <button class="btn gold-btn w-100 mt-3"
+                id="checkoutBtn">
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- LOGIN MODAL -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content login-box">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Welcome to AURA JEWELS
+                </h5>
+
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"></button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <label class="form-label">Email Address</label>
+
+                <input type="email" class="form-control mb-3"
+                    id="loginEmail" placeholder="Enter your email">
+
+                <label class="form-label">Password</label>
+
+                <input type="password" class="form-control mb-3"
+                    id="loginPassword" placeholder="Enter password">
+
+                <button class="btn gold-btn w-100" id="loginBtn">
+                    Login
+                </button>
+
+                <p class="small muted mt-3">
+                    Demo only - no real account is created.
+                </p>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+
+    <div id="liveToast" class="toast" role="alert">
+
+        <div class="toast-body" id="toastMessage">
+            Added successfully!
+        </div>
+
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- Custom JS -->
+<script src="AURA.JS"></script>
+
+</body>
+</html>
